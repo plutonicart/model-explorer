@@ -1,0 +1,128 @@
+{
+  "release": "R156 Web",
+  "passed": true,
+  "checks": [
+    "Exactly 15 scenarios: PSN1/TAK-632, PSN1/Encorafenib, MCF7/Cobimetinib × KSR1 0/15/30/50/100",
+    "All 15 files match original SHA-256, metadata, normalization, dose grids, state mapping and original conservation validation",
+    "Hook mount and initial conditions never fetch or create a result",
+    "Only explicit run loads each of the 15 exact saved results under a repository subpath",
+    "Cancellation rejects a late response and leaves no new result",
+    "Retry works after cancellation; missing and corrupt files report errors without adding results",
+    "Unsupported custom dose, cell/drug and Cobimetinib profiles cannot silently load another result",
+    "Unmounted requests cannot publish stale results",
+    "Web opens Experiment with full conditions panel, empty chart, empty session list and no fetch",
+    "Selecting a scenario fills all inputs without running",
+    "Clicking the actual Run button creates exactly one session, curve and R145 molecular diagram",
+    "All 15 scenarios run only from the Run button; all five Cobimetinib scenarios render the R155 layout",
+    "Time/Concentration, saved sessions, visibility, reset and Explorer remain interactive without requests",
+    "All 15 saved results reopen through the existing import validator",
+    "Web contains no local engine URLs or API client"
+  ],
+  "scenarios": [
+    {
+      "id": "PSN1_tak_KSR0",
+      "sha256": "1c3d811ba60f0ad20e0a7695e26ce67ad40d8447cd5e39fee6f6e8fc2d79e33a",
+      "doses": 20,
+      "time_states": 108,
+      "relative_ppERK": 1.8145206642589795
+    },
+    {
+      "id": "PSN1_tak_KSR15",
+      "sha256": "7025441b618540c7d602cd872febdc95cf53b8e244b582916dbbd403bb89b091",
+      "doses": 20,
+      "time_states": 108,
+      "relative_ppERK": 1.3610964706704043
+    },
+    {
+      "id": "PSN1_tak_KSR30",
+      "sha256": "65b65994c2434dec72223e31be30d19684095dec3fd58aa0cfc4ecc1fb750338",
+      "doses": 20,
+      "time_states": 108,
+      "relative_ppERK": 1.1307611398413862
+    },
+    {
+      "id": "PSN1_tak_KSR50",
+      "sha256": "9bdb01e45d1e2964257f7170b12fe07b23de7260d02fb1627c5a5bf4a5afd156",
+      "doses": 20,
+      "time_states": 108,
+      "relative_ppERK": 0.9029836205097603
+    },
+    {
+      "id": "PSN1_tak_KSR100",
+      "sha256": "e0c9a68b0c9286deb7aab9631621133698c3a75ef69d5e368765cb203d4d69e9",
+      "doses": 20,
+      "time_states": 108,
+      "relative_ppERK": 0.4631256590625611
+    },
+    {
+      "id": "PSN1_enc_KSR0",
+      "sha256": "714cb0aa4f411ab1fd76c15b5f4b6cf80d094e3ebbf35f12d6ae81ab7dda8ee8",
+      "doses": 20,
+      "time_states": 108,
+      "relative_ppERK": 0.7457395246946378
+    },
+    {
+      "id": "PSN1_enc_KSR15",
+      "sha256": "4280655cb7fdc50a80cc847986db49d7b9d2e0df139f8c52f73ea4ed50c0a576",
+      "doses": 20,
+      "time_states": 108,
+      "relative_ppERK": 0.6006080323661207
+    },
+    {
+      "id": "PSN1_enc_KSR30",
+      "sha256": "03d93e4d1cae41e0a2c4424322159e934d1700da64c17d829e08859a3d5fc0ae",
+      "doses": 20,
+      "time_states": 108,
+      "relative_ppERK": 0.548351490448972
+    },
+    {
+      "id": "PSN1_enc_KSR50",
+      "sha256": "1066e862bd0bc857d39b1760db2963f6bd077e80ebc4672a4cf71b5d1dabfe9c",
+      "doses": 20,
+      "time_states": 108,
+      "relative_ppERK": 0.515171252853855
+    },
+    {
+      "id": "PSN1_enc_KSR100",
+      "sha256": "a3c14b785a9e93297bfe3f03af2e35a423078bcb74517083df27f311740d0b02",
+      "doses": 20,
+      "time_states": 108,
+      "relative_ppERK": 0.48935573608923294
+    },
+    {
+      "id": "MCF7_cobi_KSR0",
+      "sha256": "fcfa4c4adb36e85ee19a9e1d78a734c100ee9671f30be47c660c1a7a4250ca15",
+      "doses": 15,
+      "time_states": 108,
+      "relative_ppERK": 0.2246509726667736
+    },
+    {
+      "id": "MCF7_cobi_KSR15",
+      "sha256": "c6c0f2ae4dc0f2f8b9494a1ebe1fc1852d2530c7439d2ad5677a225801fb1e5d",
+      "doses": 15,
+      "time_states": 108,
+      "relative_ppERK": 0.3589865685266473
+    },
+    {
+      "id": "MCF7_cobi_KSR30",
+      "sha256": "be6f29170545b2dbea7906cba839ee4558525eeeaba0c3eaac83f53361e7851b",
+      "doses": 15,
+      "time_states": 108,
+      "relative_ppERK": 0.3659104623688353
+    },
+    {
+      "id": "MCF7_cobi_KSR50",
+      "sha256": "d1121845e1a9b7578fbe2adeb138ae82522cfbc76a1313d4999c3f46fb25b4ea",
+      "doses": 15,
+      "time_states": 108,
+      "relative_ppERK": 0.355678368802642
+    },
+    {
+      "id": "MCF7_cobi_KSR100",
+      "sha256": "1d860c1945ca8b4ec0750f50731e645e7c80b898392bc9ddf48e698c8524e826",
+      "doses": 15,
+      "time_states": 108,
+      "relative_ppERK": 0.3188395344124594
+    }
+  ]
+}

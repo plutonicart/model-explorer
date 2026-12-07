@@ -1,0 +1,11 @@
+{
+  "release": "R156 Web",
+  "diagram_source": "R155 local",
+  "diagram_source_sha256": "331d564a6f93a7b11ad7eedc4725821165ab457deb5569f574350a6e9d0192b7",
+  "identical_source_sections": {
+    "function EncoForegroundWireHeads(": "5cfb30eba28cf67e45cb36b0d262bceb85b81185696983c0d83706432223f9d2",
+    "function DiagramControlMotion(": "3a9a61dc9634c3b020147a608733a66e54a5936c561bb65b279a290b947a1530",
+    "// Anchor the MEKi routes after the shared layout": "58e0c0017b5ca77c2befedc6bce83334ae53e45e7c05f73d06ade27bbfc7a61e"
+  },
+  "all_published_scenario_files_byte_identical_to_R146": true
+}

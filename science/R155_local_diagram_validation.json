@@ -1,0 +1,23 @@
+{
+  "display_cases": 40,
+  "purple_branches": 80,
+  "gray_branches": 160,
+  "blue_tee_branches": 80,
+  "reference_actions": 5,
+  "rafi_markup_identical": 12,
+  "rounded_ends": 32,
+  "centered_button_groups": 48,
+  "symmetric_blue_returns": 64,
+  "rounded_gray_ends": 16,
+  "centered_plates": 16,
+  "connected_plate_inputs": 32,
+  "feedback_hover_matches": 2,
+  "left_raf_ports": 32,
+  "centered_raf_cards": 80,
+  "centered_raf_routes": 40,
+  "continuous_teal_bends": 40,
+  "aligned_collection_routes": 40,
+  "aligned_notes": 16,
+  "protected_files": 45,
+  "passed": true
+}

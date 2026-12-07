@@ -1,0 +1,11 @@
+{
+  "release": "R156 Web",
+  "passed": true,
+  "checks": [
+    "Production index and relative JS load correctly below /model-explorer/, no local calculation client",
+    "All 15 production JSON URLs return the original bytes with application/json MIME type",
+    "Deployment guide, preview launcher, alternative profiles, provenance and validation reports are included",
+    "Included dependency-free Node preview serves HTML, JSON and HEAD correctly; missing file returns 404"
+  ],
+  "browser_automation_performed": false
+}
